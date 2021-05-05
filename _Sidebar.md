@@ -1,1 +1,0 @@
-[Sidebar](https://github.com/StoyanKYM/TechnicalWriting/wiki?fbclid=IwAR3sFn68hQPr8FGPy4rryQn1IHp4eLuOA4qG3WCuSMOsXQMFKBlB_grrYL4)
