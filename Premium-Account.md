@@ -1,4 +1,6 @@
 # Premium Plans List
+Spotify offers a set of Premium plans to best fit your needs and your background. You can decide which one is best for you from the table below.
+
 | Premium Plan  | Description | Extras |
 | ------------- | ------------- | ------------- |
 | Premium Individual  | All Premium features just for you.  | - |
