@@ -45,6 +45,3 @@ You can also create your own Spotify Playlist and share it (or not!) with the wo
 5. Add a song to your playlist.
   <img src="https://github.com/simonaen/technical-writing/blob/master/assets/playlist/add.png" width="400" height="384" /> 
   <img src="https://github.com/simonaen/technical-writing/blob/master/assets/playlist/add-2.png" width="400" height="104" /> 
-
-
-## How to toggle playlist privacy?
