@@ -4,3 +4,5 @@ It is subscription-based and offers two types of accounts:
 * Premium
 
 Regardless of your account type, you have access to all the media in the platform, although Spotify Premium gives additional benefits and functionalities to the user. In order to gain access, you are required to have an account. See how you can do that in the [How to Create a Spotify Account page](https://github.com/simonaen/technical-writing/wiki/How-to-Create-a-Spotify-Account%3F).
+
+One of Spotify's best features are the automatically and custom generated playlist. To learn more, check the [Spotify Playlists page](https://github.com/simonaen/technical-writing/wiki/Spotify-Playlists).
