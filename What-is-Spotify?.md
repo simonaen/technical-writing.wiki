@@ -4,8 +4,3 @@ It is subscription-based and offers two types of accounts:
 * Premium
 
 Regardless of your account type, you have access to all the media in the platform, although Spotify Premium gives additional benefits and functionalities to the user. In order to gain access, you are required to have an account. See how you can do that in the [How to Create a Spotify Account page](https://github.com/simonaen/technical-writing/wiki/How-to-Create-a-Spotify-Account%3F).
-
-## What is the Difference between _Spotify Free_ and _Spotify Premium_?
-With _Spotify Premium_, you have more freedom with that you listen to. You have unlimited skips when playing music. The infographic below shows some of the features you get with _Spotify Premium_.
-
-![Spotify Premium VS Spotify Free](https://github.com/simonaen/technical-writing/blob/master/assets/Spotify_Infographic.png)
