@@ -1,0 +1,1 @@
+This documentation is a university assignment for Technical Writing course.
