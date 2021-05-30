@@ -1,4 +1,8 @@
-_Spotify_ is a streaming platform form music and podcasts. You can stream content on pretty much every device, including smartphones, desktop, tablets, cars, TV's. In order to start using _Spotify_ on any device, you have to download the app or log into the browser app. You can do that [here](https://www.spotify.com/bg-en/).\
+### Summary
+In this section you can get acquainted with Spotify and some of its functionalities.
+
+### Detailed Overview
+Spotify is a streaming platform form music and podcasts. You can stream content on pretty much every device, including smartphones, desktop, tablets, cars, TV's. In order to start using _Spotify_ on any device, you have to download the app or log into the browser app. You can do that [here](https://www.spotify.com/bg-en/).\
 It is subscription-based and offers two types of accounts:
 * Free
 * Premium
