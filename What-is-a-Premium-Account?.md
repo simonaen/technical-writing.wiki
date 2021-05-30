@@ -1,10 +1,9 @@
 ### Summary
-_In this section you can find information about the Spotify Premium membership plans._
+In this section you can find information about the Spotify Premium membership plans.
 
-### What is the Difference between _Spotify Free_ and _Spotify Premium_?
-With _Spotify Premium_, you have more freedom with that you listen to. You have unlimited skips when playing music. The infographic below shows some of the features you get with _Spotify Premium_.
+### Detailed Overview
+Spotify Premium is a payed membership plan that grants you access to special features, personalised by your listening activity. There are a few memberships plans explained in the section below. If you are already familiar with Spotify Premium and want to upgrade - check [this guide](https://github.com/simonaen/technical-writing/wiki/How-to-Upgrade-to-Spotify-Premium).
 
-![Spotify Premium VS Spotify Free](https://github.com/simonaen/technical-writing/blob/master/assets/Spotify_Infographic.png)
 ### Premium Plans List
 Spotify offers a set of Premium plans to best fit your needs and your background. You can decide which one is best for you from the table below.
 
