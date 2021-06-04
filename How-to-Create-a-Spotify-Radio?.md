@@ -1,5 +1,5 @@
 ### Summary
-In this section you can learn how to create a Spotify Radio. If you're interested in learning more about Spotify playlists - see our [Spotify Playlists](https://github.com/simonaen/technical-writing/wiki/Spotify-Playlists) guide.
+In this section you can learn how to create a Spotify Radio. A Spotify Radio initialises a playlist with songs similar to a single song. If you're interested in learning more about Spotify playlists - see our [Spotify Playlists](https://github.com/simonaen/technical-writing/wiki/Spotify-Playlists) guide.
 
 ### Prerequisites
 You should have selected a song, based on which you would like to create a Spotify Radio.
